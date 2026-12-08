@@ -1,0 +1,54 @@
+{
+  "referenceId": "LC08_L2SP_145044_20260526_02_T1",
+  "rows": [
+    {
+      "date": "2023-06-03",
+      "id": "LC08_L2SP_145044_20230603_02_T1",
+      "cloud": 1.09,
+      "satellite": "Landsat 8",
+      "validShare": 97.22156219803894,
+      "count": 425511,
+      "lst": 50.755051250473855,
+      "ndvi": 0.3335316542310595,
+      "ndbi": -0.028346271947421623
+    },
+    {
+      "date": "2024-05-20",
+      "id": "LC08_L2SP_145044_20240520_02_T1",
+      "cloud": 1.28,
+      "satellite": "Landsat 8",
+      "validShare": 98.89636413421044,
+      "count": 425511,
+      "lst": 47.60336538213277,
+      "ndvi": 0.3234920504281431,
+      "ndbi": -0.008001295216206007
+    },
+    {
+      "date": "2025-06-08",
+      "id": "LC08_L2SP_145044_20250608_02_T1",
+      "cloud": 0.76,
+      "satellite": "Landsat 8",
+      "validShare": 98.46685811139548,
+      "count": 425511,
+      "lst": 45.042139775514144,
+      "ndvi": 0.32880534947519374,
+      "ndbi": -0.03298444512669151
+    },
+    {
+      "date": "2026-05-26",
+      "id": "LC08_L2SP_145044_20260526_02_T1",
+      "cloud": 0.0,
+      "satellite": "Landsat 8",
+      "validShare": 100.0,
+      "count": 425511,
+      "lst": 49.513755845083246,
+      "ndvi": 0.28250127184929,
+      "ndbi": -0.012411708999876887
+    }
+  ],
+  "commonCount": 425511,
+  "commonShare": 96.29058865859702,
+  "referenceCount": 441903,
+  "skipped": [],
+  "message": "Selected May\u2013early June Landsat 8 snapshots on identical jointly valid grid cells. Not annual averages or climate trends. Each historical scene must cover >=80% of reference pixels; common coverage >=70%."
+}

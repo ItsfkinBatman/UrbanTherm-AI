@@ -46,3 +46,4 @@ print("PASS: Hotspot classification")
 print("PASS: Valid pixel consistency")
 
 print("\nALL DATA VALIDATION CHECKS PASSED!")
+
